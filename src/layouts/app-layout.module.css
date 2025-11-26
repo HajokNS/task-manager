@@ -1,0 +1,31 @@
+.appContainer {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+}
+
+.sidebarArea {
+    flex-shrink: 0;
+    width: 280px;
+    background-color: #000;
+}
+
+.mainContentArea {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    background-color: #f7f9fb;
+}
+
+.topbarArea {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.pageContent {
+    flex-grow: 1;
+    padding: 32px;
+}

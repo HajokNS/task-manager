@@ -1,0 +1,358 @@
+.dashboard {
+    padding: 10px;
+    background-color: #f7f9fb;
+    min-height: calc(100vh - 80px);
+    font-family: 'Inter', sans-serif;
+}
+
+.title {
+    font-size: 2.25rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 16px;
+    margin-top: 0;
+}
+
+.dashboardContentGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+}
+
+@media (min-width: 1024px) {
+    .dashboardContentGrid {
+        grid-template-columns: 2fr 1fr;
+    }
+}
+
+.sectionHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.sectionHeader h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.dateRange {
+    font-size: 0.875rem;
+    color: #6b7280;
+    font-weight: 500;
+}
+
+.addTaskBtn {
+    display: flex;
+    align-items: center;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #ef4444;
+    transition: color 0.2s;
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 0;
+}
+.addTaskBtn:hover {
+    color: #dc2626;
+}
+
+.addTaskBtn span {
+    font-size: 1.125rem;
+    margin-right: 4px;
+}
+
+.taskCard {
+    background-color: #fff;
+    padding: 16px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
+                0 2px 4px -2px rgba(0, 0, 0, 0.05);
+    display: flex;
+    margin-bottom: 16px;
+    border: 1px solid #f3f4f6;
+    align-items: flex-start;
+    cursor: pointer;
+    transition: transform 0.1s, box-shadow 0.1s;
+}
+
+.taskCard:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 10px -1px rgba(0, 0, 0, 0.1),
+                0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.taskCard:last-child {
+    margin-bottom: 0;
+}
+
+.taskCardGrow {
+    flex-grow: 1;
+}
+
+.taskTitle {
+    font-weight: 600;
+    font-size: 1.125rem;
+    color: #1f2937;
+    margin-bottom: 4px;
+}
+
+.taskDescription {
+    font-size: 0.875rem;
+    color: #6b7280;
+    margin-bottom: 12px;
+}
+
+.taskMeta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.75rem;
+}
+
+.taskPriority {
+    padding: 2px 8px;
+    border-radius: 9999px;
+    font-weight: 500;
+}
+
+.priorityВисокий {
+    background-color: #fee2e2;
+    color: #dc2626;
+}
+.priorityСередній {
+    background-color: #fef9c3;
+    color: #ca8a04;
+}
+.priorityСкладний {
+    background-color: #dbeafe;
+    color: #2563eb;
+}
+.priorityНизький {
+    background-color: #e5e7eb;
+    color: #4b5563;
+}
+
+
+.priority-border-Високий {
+     border-left: 5px solid #dc2626; 
+}
+
+.priority-border-Складний {
+     border-left: 5px solid #2563eb; 
+}
+
+.priority-border-Середній {
+     border-left: 5px solid #ca8a04; 
+}
+
+.priority-border-Низький {
+     border-left: 5px solid #4b5563; 
+}
+
+.priority-border-Високий {
+     border-left: 5px solid #dc2626;
+}
+.priority-border-Середній {
+     border-left: 5px solid #ca8a04;
+}
+.priority-border-Складний {
+     border-left: 5px solid #2563eb;
+}
+.priority-border-Низький {
+     border-left: 5px solid #4b5563;
+}
+
+.taskStatus {
+    color: #6b7280;
+}
+.taskStatus span {
+    font-weight: 500;
+    color: #2563eb;
+}
+
+.taskCreatedDate {
+    color: #9ca3af;
+}
+
+.taskThumbnail {
+    width: 96px;
+    height: 56px;
+    border-radius: 8px;
+    object-fit: cover;
+    margin-left: 16px;
+    flex-shrink: 0;
+}
+
+.completed {
+    opacity: 0.8;
+    transition: opacity 0.2s;
+    border-left: 5px solid #10b981;
+}
+.completed:hover {
+    opacity: 1;
+}
+
+.completed .taskTitle {
+    text-decoration: line-through;
+}
+.completed .taskThumbnail {
+    filter: grayscale(100%);
+}
+.completed .taskStatus span {
+    color: #047857;
+}
+
+.taskStatusBlock {
+    background-color: #fff;
+    padding: 24px;
+    border-radius: 16px;
+    box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1),
+                0 4px 6px -4px rgba(0,0,0,0.1);
+    margin-bottom: 32px;
+    border: 1px solid #f3f4f6;
+}
+
+.taskStatusBlock h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #000000; 
+    margin-bottom: 24px;
+}
+
+.pieChartsContainer {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    margin-bottom: 24px;
+    gap: 16px;
+    padding: 0 8px;
+}
+
+.chartItem {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100px;
+}
+
+.chartPercent {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1.125rem;
+    color: #1f2937;
+    margin-bottom: 12px;
+    background-color: #fff;
+    box-sizing: border-box;
+}
+
+.completedDot .chartPercent {
+    background-color: #d1fae5;
+    border: 4px solid #10b981;
+}
+.completedDot .chartLabel {
+    background-color: #10b981;
+    color: #ffffff;
+}
+
+.inProgressDot .chartPercent {
+    background-color: #dbeafe;
+    border: 4px solid #3b82f6;
+}
+.inProgressDot .chartLabel {
+    background-color: #3b82f6;
+    color: #ffffff;
+}
+
+.notStartedDot .chartPercent {
+    background-color: #fee2e2;
+    border: 4px solid #ef4444;
+}
+.notStartedDot .chartLabel {
+    background-color: #ef4444;
+    color: #ffffff;
+}
+
+.chartLabel {
+    font-size: 0.75rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 4px 0;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.chartLabel span {
+    display: none;
+}
+
+.completedTasksList {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.taskListContainer {
+    background-color: #ffffff;
+    padding: 24px;
+    border-radius: 16px;
+    box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1),
+                0 4px 6px -4px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #f3f4f6;
+    margin-bottom: 32px; 
+}
+
+.priorityBorderВисокий {
+     border-left: 5px solid #dc2626;
+}
+.priorityBorderСередній {
+     border-left: 5px solid #ca8a04;
+}
+.priorityBorderСкладний {
+     border-left: 5px solid #2563eb;
+}
+.priorityBorderНизький {
+     border-left: 5px solid #4b5563;
+}
+
+@media (max-width: 768px) {
+    .dashboard {
+        padding: 16px;
+    }
+    .title {
+        font-size: 1.75rem;
+        margin-bottom: 24px;
+    }
+    .pieChartsContainer {
+        flex-direction: column;
+        align-items: center;
+    }
+    .chartItem {
+        width: 100%;
+        max-width: 200px;
+        margin-bottom: 16px;
+    }
+    .sectionHeader {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+    .dateRange {
+        order: 3;
+    }
+
+    
+}
