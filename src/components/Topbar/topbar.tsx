@@ -13,7 +13,7 @@ const navigate = useNavigate();
                 <span className={styles.logoRed}>Task</span>
                 <span className={styles.logoBlack}>Manager</span>
             </div>
-
+ 
             <div className={styles.topbarCenter}>
                 <div className={styles.searchBox}>
                     <input
